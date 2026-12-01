@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16070d">
+  <meta name="description" content="নতুন বছরের শুরুতে একটি নীরব, আন্তরিক অনুভূতির ছোট্ট উপহার।">
+  <title>A Little Wish for 2027 ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="hearts-layer" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="শুরুতে ফিরে যাও"> <span>♥</span> A LITTLE WISH</a>
+    <nav><a href="#message">একটু কথা</a><a href="#wishes">শুভকামনা</a><a href="#final">শেষ কথা</a></nav>
+    <button id="soundBtn" class="sound-btn" type="button" aria-pressed="false">♫ <span>সুর চালু</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="eyebrow"><span class="eyebrow-line"></span> A NEW CHAPTER BEGINS <span class="eyebrow-line"></span></div>
+      <p class="small-intro">কিছু অনুভূতি নাম চায় না, শুধু একটু জায়গা চায়…</p>
+      <h1>তোমার জন্য<br><em>একটু আলাদা</em> <span>নতুন বছর</span></h1>
+      <p class="hero-copy">২০২৭ হোক সুন্দর কিছু মুহূর্তের শুরু—<br>যেখানে থাকবে হাসি, শান্তি আর অনেক ভালো থাকা।</p>
+      <a href="#countdown" class="primary-link">এই ছোট্ট আয়োজনটা দেখো <span>↓</span></a>
+      <div class="scroll-note">SCROLL TO FEEL THE MOMENT</div>
+    </section>
+
+    <section class="count-section section" id="countdown">
+      <div class="section-kicker">THE COUNTDOWN</div>
+      <h2>নতুন বছরের অপেক্ষায়</h2>
+      <p class="muted">সময় গুনছি নতুন একটা শুরুর জন্য।</p>
+      <div class="countdown" aria-label="২০২৭ শুরু হতে বাকি সময়">
+        <div class="time-card"><strong id="days">০০</strong><span>দিন</span></div>
+        <div class="time-card"><strong id="hours">০০</strong><span>ঘণ্টা</span></div>
+        <div class="time-card"><strong id="minutes">০০</strong><span>মিনিট</span></div>
+        <div class="time-card"><strong id="seconds">০০</strong><span>সেকেন্ড</span></div>
+      </div>
+      <p id="countdown-note" class="count-note">প্রতিটি নতুন মুহূর্তের জন্য রইল একরাশ শুভকামনা।</p>
+    </section>
+
+    <section class="letter-section section" id="message">
+      <div class="section-kicker">A NOTE FROM THE HEART</div>
+      <h2>একটু কথা ছিল…</h2>
+      <p class="muted">সব কথা মুখে বলা যায় না। কিছু কথা এভাবেই থাক।</p>
+      <div class="envelope-wrap">
+        <button id="openLetter" class="envelope" type="button" aria-expanded="false" aria-controls="letter">
+          <span class="envelope-heart">♥</span><span class="envelope-label">একটা ছোট্ট চিঠি</span><span class="envelope-hint">খুলতে স্পর্শ করো</span>
+        </button>
+        <article id="letter" class="letter" hidden>
+          <div class="letter-top">DEAR YOU <span>✦</span></div>
+          <p>নতুন বছরের শুরুতে তোমাকে শুধু এটুকু বলতে চাই—তোমার উপস্থিতি আমার সাধারণ দিনগুলোকেও একটু সুন্দর করে দেয়।</p>
+          <p>হয়তো সব অনুভূতির কোনো নাম হয় না, আর সব কথা বলারও প্রয়োজন পড়ে না। কিছু ভালো লাগা নীরবে থাকুক, নিজের মতো করে।</p>
+          <p>তোমার ২০২৭ ভরে উঠুক সাফল্য, সুস্থতা, শান্তি আর এমন সব ছোট ছোট আনন্দে—যেগুলো মনে রাখার মতো।</p>
+          <p class="letter-sign">ভালো থেকো, সবসময়। <span>♥</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wishes-section section" id="wishes">
+      <div class="section-kicker">MY WISHES FOR YOU</div>
+      <h2>নতুন বছরে তোমার জন্য</h2>
+      <p class="muted">কিছু ছোট্ট চাওয়া, মন থেকে।</p>
+      <div class="wish-grid">
+        <article class="wish-card"><span>✧</span><h3>অনেক হাসি</h3><p>প্রতিদিন অন্তত একটি কারণ থাকুক মন খুলে হাসার।</p></article>
+        <article class="wish-card"><span>☾</span><h3>মনের শান্তি</h3><p>ব্যস্ততার মাঝেও নিজের জন্য একটু নির্ভার সময় রেখো।</p></article>
+        <article class="wish-card"><span>✦</span><h3>স্বপ্নপূরণ</h3><p>তোমার চেষ্টা একদিন সুন্দর সাফল্য হয়ে ফিরে আসুক।</p></article>
+        <article class="wish-card"><span>♡</span><h3>ভালো থাকা</h3><p>শরীর, মন—দুটোই থাকুক যত্নে আর ভালোবাসায়।</p></article>
+      </div>
+    </section>
+
+    <section class="quote-section section">
+      <div class="quote-mark">“</div>
+      <blockquote>কিছু মানুষ জীবনে আসে,<br>আর সাধারণ মুহূর্তগুলোও<br><em>একটু বিশেষ</em> হয়ে যায়।</blockquote>
+      <div class="quote-rule"></div><p>Some feelings are beautiful, even when left unspoken.</p>
+    </section>
+
+    <section class="final-section section" id="final">
+      <div class="section-kicker">MIDNIGHT • 01 JANUARY 2027</div>
+      <div class="big-heart">♥</div>
+      <h2>শুভ নববর্ষ <em>২০২৭</em></h2>
+      <p>নতুন বছর তোমার জীবনে বয়ে আনুক<br>অনেক আলো, আনন্দ আর সুন্দর গল্প।</p>
+      <button id="celebrateBtn" class="primary-btn" type="button">একটু আনন্দ ছড়িয়ে দাও ✨</button>
+      <p class="closing">No pressure. No expectations. Just a sincere wish. ❤️</p>
+    </section>
+  </main>
+
+  <footer><span>MADE WITH A LITTLE COURAGE & LOTS OF GOOD WISHES</span><span>© 2027 • ♥</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
